@@ -57,6 +57,20 @@ const teamMembers = [
     education:
       "Ukończyłam studia magisterskie z fizjoterapii na Uniwersytecie Jana Kochanowskiego w Kielcach. Mam kursy I i II stopnia integracji sensorycznej PSTIS, kinesiotapingu, Globalnej Terapii Stopy i Terapii NeuroTaktylnej. Obecnie studiuję w Akademii Osteopatii w Krakowie.",
   },
+  {
+    name: "Izabela Wiercioch",
+    role: "Logopedka, terapeutka miofunkcjonalna oraz terapeutka ręki i stopy",
+    image: "/images/team/Iza.jpg",
+    description:
+      "W pracy patrzę na dziecko całościowo — wspieram nie tylko prawidłową wymowę, ale także oddech, połykanie, napięcie mięśniowe, sprawność i koordynację. Metody terapii dobieram indywidualnie, uwzględniając potrzeby dziecka. Doświadczenie zdobywałam również w szpitalu onkologicznym, gdzie szczególnie ważne były spokój, cierpliwość i empatia. Te same wartości wnoszę do pracy z dziećmi.",
+    therapies: [
+      "Logopedia i terapia miofunkcjonalna",
+      "Terapia ręki i stopy",
+      "Terapia grafomotoryczna",
+    ],
+    education:
+      "Ukończyłam elektroradiologię w Akademii Medycznej w Lublinie oraz logopedię ogólną na Uniwersytecie Jana Kochanowskiego w Kielcach. Jestem w trakcie specjalizacji z neurologopedii. Ukończyłam kursy terapii miofunkcjonalnej I i II stopnia, terapii ręki i stopy I i II stopnia, grafomotoryki, masażu logopedycznego oraz elektrostymulacji w logopedii. W pracy wykorzystuję m.in. metodę krakowską i trening słuchowo-głosowy Forbrain.",
+  },
 ];
 
 const features = [
