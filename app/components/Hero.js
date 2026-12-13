@@ -97,10 +97,10 @@ export default function Hero() {
             <div className="absolute inset-8 rounded-full bg-secondary-100/70 blur-2xl" />
             <div className="relative aspect-[3/4] overflow-hidden rounded-[45%] bg-gradient-to-b from-primary-50 via-white to-secondary-50">
               <Image
-                src="/images/team/EwelinaTop.jpg"
+                src="/images/team/1000101068.jpg"
                 alt="Ewelina Cecko, założycielka Sensus"
                 fill
-                className="object-contain mix-blend-multiply"
+                className="object-cover object-[36%_center] translate-x-[7px] mix-blend-multiply"
                 priority
                 sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 50vw"
               />
