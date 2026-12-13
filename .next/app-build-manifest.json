@@ -1,22 +1,22 @@
 {
   "pages": {
     "/_not-found": [
-      "static/chunks/webpack-deda30856b4c27a9.js",
+      "static/chunks/webpack-9e4751f4b1d27d91.js",
       "static/chunks/fd9d1056-090121537ec66d34.js",
       "static/chunks/472-f7a62f1fc062182f.js",
       "static/chunks/main-app-a3dd6b68112f8d2a.js",
       "static/chunks/app/_not-found-125f5cc259965b33.js"
     ],
     "/layout": [
-      "static/chunks/webpack-deda30856b4c27a9.js",
+      "static/chunks/webpack-9e4751f4b1d27d91.js",
       "static/chunks/fd9d1056-090121537ec66d34.js",
       "static/chunks/472-f7a62f1fc062182f.js",
       "static/chunks/main-app-a3dd6b68112f8d2a.js",
-      "static/css/a71040e90d809337.css",
-      "static/chunks/app/layout-b222e66b6e0ffd46.js"
+      "static/css/2e44a193f05956ed.css",
+      "static/chunks/app/layout-ff948802937e3432.js"
     ],
     "/page": [
-      "static/chunks/webpack-deda30856b4c27a9.js",
+      "static/chunks/webpack-9e4751f4b1d27d91.js",
       "static/chunks/fd9d1056-090121537ec66d34.js",
       "static/chunks/472-f7a62f1fc062182f.js",
       "static/chunks/main-app-a3dd6b68112f8d2a.js",
@@ -25,7 +25,7 @@
       "static/chunks/app/page-46e700510f72c904.js"
     ],
     "/zespol/page": [
-      "static/chunks/webpack-deda30856b4c27a9.js",
+      "static/chunks/webpack-9e4751f4b1d27d91.js",
       "static/chunks/fd9d1056-090121537ec66d34.js",
       "static/chunks/472-f7a62f1fc062182f.js",
       "static/chunks/main-app-a3dd6b68112f8d2a.js",

@@ -94,8 +94,7 @@ export default function Hero() {
 
           {/* Image */}
           <div className="relative mx-auto w-full max-w-xl">
-            <div className="absolute inset-8 rounded-full bg-secondary-100/70 blur-2xl" />
-            <div className="relative aspect-[3/4] overflow-hidden rounded-[45%] bg-gradient-to-b from-primary-50 via-white to-secondary-50">
+            <div className="relative aspect-[3/4] overflow-hidden rounded-[2.5rem] bg-gradient-to-b from-primary-50 via-white to-secondary-50">
               <Image
                 src="/images/team/1000101068.jpg"
                 alt="Ewelina Cecko, założycielka Sensus"
